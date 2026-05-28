@@ -1,0 +1,8 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C7,C6,C5";"C_Disc_D5.0mm_W2.5mm_P2.50mm";3;"0.1uf";;;
+2;"C4,C3";"CP_Radial_D8.0mm_P3.50mm";2;"C_Polarized";;;
+3;"J6,J2";"PinHeader_1x04_P2.54mm_Vertical";2;"Conn_01x04_Pin";;;
+4;"J5,J1";"TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal";2;"Screw_Terminal_01x02";;;
+5;"C2,C1";"CP_Radial_D8.0mm_P3.50mm";2;"100uf";;;
+6;"A1,A2";"Pololu_Breakout-16_15.2x20.3mm";2;"Pololu_Breakout_DRV8825";;;
+7;"J4,J3";"PinSocket_1x19_P2.54mm_Vertical";2;"Conn_01x19_Socket";;;
