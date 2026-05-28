@@ -1,0 +1,51 @@
+** Drc report for Trial_error.kicad_pcb **
+** Created on 2026-05-27T16:12:25+0530 **
+** Report includes: Errors **
+
+** Found 3 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(185.5000 mm, 96.0000 mm): Footprint C9
+    @(188.8700 mm, 88.8000 mm): Footprint U3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(202.3000 mm, 120.2500 mm): Footprint C8
+    @(198.1700 mm, 126.5000 mm): Footprint U6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(212.5000 mm, 96.5800 mm): Footprint U5
+    @(206.0000 mm, 93.0500 mm): Footprint C10
+
+** Found 7 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.8300 mm, 64.7500 mm): Pad 1 [/VDD] of R2 on F.Cu
+    @(167.3350 mm, 64.5915 mm): Track [/VDD] on F.Cu, length 1.3235 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.7750 mm, 62.2250 mm): Track [/VDD] on B.Cu, length 1.8031 mm
+    @(168.0000 mm, 63.9265 mm): Track [/VDD] on F.Cu, length 0.9405 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(173.0500 mm, 122.5800 mm): PTH pad 6 [/VDD] of U7
+    @(173.0500 mm, 120.0400 mm): PTH pad 5 [/VDD] of U7
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(175.0700 mm, 89.9000 mm): Track [/VDD] on F.Cu, length 28.7100 mm
+    @(173.0500 mm, 120.0400 mm): PTH pad 5 [/VDD] of U7
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.6900 mm, 44.4700 mm): Zone [GND] on B.Cu, priority 0
+    @(140.6900 mm, 44.4700 mm): Zone [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.4400 mm, 72.9100 mm): Track [/13] on F.Cu, length 2.9194 mm
+    @(168.7056 mm, 72.4000 mm): Track [/13] on F.Cu, length 15.7039 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(173.0500 mm, 125.1200 mm): PTH pad 7 [/26] of U7
+    @(177.6000 mm, 126.2200 mm): Track [/26] on B.Cu, length 1.5556 mm
+
+** Found 0 Footprint errors **
+
+** End of Report **
